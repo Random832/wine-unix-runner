@@ -1,0 +1,11 @@
+; File generated automatically from bridge.spec; do not edit!
+
+LIBRARY bridge.dll
+
+EXPORTS
+  DllMain @1
+  SpawnUnixProcessInPty @2
+  ResizePty @3
+  SpawnUnixProcess @4
+  GetExitStatusUnixProcess @5
+  SpawnUnixProcessInPipe @6

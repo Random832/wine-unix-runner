@@ -1,0 +1,6 @@
+@ stdcall DllMain(ptr long ptr)
+@ stdcall SpawnUnixProcessInPty(ptr ptr ptr ptr ptr)
+@ stdcall ResizePty(ptr ptr)
+@ stdcall SpawnUnixProcess(ptr ptr ptr)
+@ stdcall GetExitStatusUnixProcess(long ptr long)
+@ stdcall SpawnUnixProcessInPipe(ptr ptr long ptr ptr)
